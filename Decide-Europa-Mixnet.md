@@ -49,4 +49,8 @@ Por ejemplo si se ha subido el archivo zkp.py al repositorio con el commit "prue
 > * **Revision:** En esta columna se escribirán las _issues_ que están siendo revisadas.
 > * **Done:** En esta columna se escribiran las _issues_ finalizadas.
 
+***
+
+Toda la información de como se realizarán los pull request se encuentra en la wiki de Decide-Europa.
+
 
