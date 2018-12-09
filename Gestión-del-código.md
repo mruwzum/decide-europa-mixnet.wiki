@@ -1,11 +1,5 @@
-# Wiki de Decide-Europa-Mixnet
-### Estructura del repositorio
-Este repositorio es un fork de decide-Europa, del cual hemos creado Decide-Europa-Mixnet en este se encuentran todos los miembros del equipo de Mixnet. La coordinación del grupo se llevará a cabo en el grupo de Whatsapp del equipo.
-Dentro de Decide-Europa-Mixnet se ha creado un entorno virtual para hacer nuestras pruebas con la finalidad de estar aislados.
+# Gestión del código
 
-## Gestion del código
-### Objetivo del documento:
-Este documento se crea con la finalidad de establecer la forma en la que se gestionará el código en el repositorio de Decide-Europa-Mixnet.
 
 ### Normas de los commits
 * Los commits contendran una etiqueta en el título que describirá el tipo de cambio que se ha realizado, estos estados han sido obtenidos de http://udacity.github.io/git-styleguide/
