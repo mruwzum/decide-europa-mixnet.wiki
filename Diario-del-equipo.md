@@ -1,1 +1,44 @@
-Prueba
+# Diario de bitácora
+
+**Grupo: Europa, departamento de recuento (MIXNET)**
+
+## Acciones realizadas por el equipo:
+
+* **Día 3/10/2018:**
+Creación del grupo de EGC. Primera toma de contacto con el proyecto y primeras ideas a la hora de elegir el departamento a desarrollar.
+
+* **Día 8/10/2018:**
+Se ha seleccionado Django como lenguaje de desarrollo para nuestro proyecto. Se ha seleccionado este lenguaje con la finalidad de aprender un framework de Python que no habíamos visto antes. Además se ha encontrado mucha documentación de este.
+
+* **Día 11/10/2018:**
+Después de realizar el primer laboratorio con Docker, hemos visto que para realizar la práctica de la manera más eficaz se necesita una máquina con Linux. Se ha reunido el equipo para ayudar a realizar un dual boot a los integrantes del equipo que tienen Windows.
+
+* **Día 19/10/2018:**
+El equipo ha elegido el departamento que se encarga de MIXNET. El equipo es consciente de que es una de las partes con un plus de dificultad ya que deberemos tocar temas criptográficos. 
+
+
+* **Día 26/10/2018**
+Se ha discutido la organización de git dentro del proyecto Europa, se ha establecido el flujo de trabajo y la distribución de este.
+
+* **Día 28/10/2018**
+Primera toma de contacto con el código de la mixnet. El equipo se ha comprometido estudiar el código individualmente para poner ideas en común en una siguiente reunión.
+
+* **Día 2/11/2018**
+Primera reunión para explicar las conclusiones que cada uno había extraído. El código se ha comprendido y se han realizado las primeras pruebas con el Gamal, somos capaces de cifrar y descifrar con este algoritmo.
+
+* **Día 4/11/2018**
+Se ha expuesto la posibilidad de realizar las ZKP también conocidas como las pruebas de cero conocimiento. El equipo se ha mostrado unánime en esta decisión y se ha empezado a investigar.
+
+
+* **Día 7/11/2018**
+Se está analizando un paper https://www.irjet.net/archives/V3/i11/IRJET-V3I11298.pdf donde se explica el funcionamiento de las pruebas de 0 conocimiento de una forma muy precisa. Hemos contactado con un profesor de Tarragona que es experto en este tema para aclarar dudas.
+.
+
+* **Día 15/11/2018**
+Se ha empezado a implementar el algoritmo encontrado en el paper que se ha especificado en el anterior post. Creemos tener un código funcional de las pruebas de cero conocimiento. Esperamos a la revisión del código el próximo día 27/11/2018 para verificar el correcto funcionamiento de nuestro código.
+
+* **Día 20/11/2018**
+Revisión del código a entregar, de los entornos de desarrollo y del estado del proyecto de forma global. Edición del PDF de la defensa. Planificación del tiempo de la defensa. Creación de documentación y comentado de código.
+
+* **Día 23/11/2018**
+Reunión antes del primer milestone para hacer un “simulacro de defensa” con todo el equipo.
