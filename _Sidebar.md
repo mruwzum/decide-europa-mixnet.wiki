@@ -3,7 +3,7 @@
   + [Gestión de las incidencias](./Issues)
   + [Zero Knowledge Proof](./ZKP)
   + [Diario de equipo](./Diario-del-equipo)
+  + [Licencia](./Licencia)
   + [Automatización:](./Automatización)
     - [Travis.ci](./Travis)
     - [Heroku](./heroku)
-  + [Licencia](./Licencia)
