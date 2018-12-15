@@ -21,4 +21,5 @@ Por ejemplo si se ha subido el archivo zkp.py al repositorio con el commit "prue
 ***
 
 En el siguiente diagrama se especifica el proceso:
-![](https://i.ibb.co/TKNVRD9/Untitled-Diagram.png)
+
+![Commit flow diagram](https://i.ibb.co/TKNVRD9/Untitled-Diagram.png)
