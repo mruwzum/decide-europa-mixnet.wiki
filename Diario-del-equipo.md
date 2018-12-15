@@ -1,6 +1,6 @@
 # Diario de bitácora :ledger:
 
-**Grupo: Europa, departamento de recuento (MIXNET)**
+:family: **Grupo: Europa, departamento de recuento (MIXNET)**
 
 ## Acciones realizadas por el equipo:
 
