@@ -1,6 +1,6 @@
 Heroku en un servicio similar a Travis, vinculándolo con Github podemos crear un pipeline de automatización que en cada commit detectado de nuestro proyecto, cree un nuevo desplegable.
 
-Para ello, debemos configurar nuestro proyecto como se indica en la [siguiente guía](https://devcenter.heroku.com/articles/django-app-configuration), además de desactivar los "static assets de Django" como se indica en esta [otra guía](https://devcenter.heroku.com/articles/django-assets) o con el comando ```heroku config:set DISABLE_COLLECTSTATIC=1```.
+Para ello, debemos configurar nuestro proyecto como se indica en la siguiente[ guía](https://devcenter.heroku.com/articles/django-app-configuration), además de desactivar los "static assets de Django" como se indica en esta otra[ guía](https://devcenter.heroku.com/articles/django-assets) o con el comando ```heroku config:set DISABLE_COLLECTSTATIC=1```.
 
 * Para crear nuevas aplicaciones en heroku usaremos:
 
