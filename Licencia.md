@@ -12,4 +12,4 @@ La Affero GPL es íntegramente una GNU GPL con una cláusula nueva que añade la
 | :heavy_check_mark: Uso heredado  |               |:copyright: Uso de red es distribución |
 | :heavy_check_mark: Uso privado   |               |:copyright: Misma licencia |
 
-Se puede encontrar nuestra licencia dentro del proyecto en la siguiente [ubicación](https://github.com/mruwzum/decide-europa-mixnet/blob/master/LICENSE).
+Nuestra licencia se puede encontrar dentro del proyecto en la siguiente [ubicación](https://github.com/mruwzum/decide-europa-mixnet/blob/master/LICENSE).
