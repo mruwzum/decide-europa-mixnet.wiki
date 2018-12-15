@@ -1,4 +1,4 @@
-# Gestión de las issues   :page_facing_up:
+# Gestión de las incidencias (_issues_) :page_facing_up:
 ### Título de las issues:
 Ha de contener un título descriptivo con el fin de poder concretar de que se trata dicha issue.
 ### Contenido de la issues:
