@@ -1,7 +1,6 @@
 :notebook_with_decorative_cover: COSAS POR HACER Y PREGUNTAS:
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
+- [x] Lorem ipsum dolor sit amet
+- [ ] Lorem ipsum dolor sit amet
 
 ***
 
