@@ -15,10 +15,9 @@ env:
 before_install:
 - cd decide
 install:
-- pip install -r ../requirements.txt
+- pip install -r ../requirements-build.txt
 script:
  - cd mixnet
- - python3 zkp.py
  - cd ..
 services:
   - postgresql
@@ -31,7 +30,9 @@ before_script:
  - cd decide
  - psql -c "create user decide with password 'decide'"
  - psql -c "create database decide owner decide"
+ - psql -c "alter user decide createdb"
  - python3 manage.py migrate
+ - python3 manage.py test mixnet.tests
 ```
 Este archivo indica a Travis que el lenguaje a usar es Python3.6, y configura el entorno de Django además de instalar todas las dependencias necesarias para el correcto despliegue y ejecución de nuestro proyecto.
 
