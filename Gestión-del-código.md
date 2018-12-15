@@ -2,7 +2,7 @@
 
 
 ### Normas de los commits
-* Los commits contendran una etiqueta en el título que describirá el tipo de cambio que se ha realizado, estos estados han sido obtenidos de http://udacity.github.io/git-styleguide/
+* Los commits contendran una etiqueta en el título que describirá el tipo de cambio que se ha realizado, estos estados han sido obtenidos de [la guía](http://udacity.github.io/git-styleguide/).
 > * **Feat:** Una nueva caracteristica.
 > * **Fix:** Se soluciono un bug.
 > * **Docs:** Se realizaron cambios en la documentacion.
