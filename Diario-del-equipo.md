@@ -1,4 +1,4 @@
-# Diario de bitácora
+# Diario de bitácora :ledger:
 
 **Grupo: Europa, departamento de recuento (MIXNET)**
 
