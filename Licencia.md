@@ -6,8 +6,8 @@ La Affero GPL es íntegramente una GNU GPL con una cláusula nueva que añade la
 
 | Permisos      | Limitaciones  | Condiciones  |
 | :-----------: |:------------: | :-----------:|
-| Uso comercial |No responsabilidad|Aviso de licencia y copyright |
-| Modificación  |No garantía    | Estado de cambios  |
+| Uso comercial |:heavy_check_mark: responsabilidad|Aviso de licencia y copyright |
+| Modificación  |:heavy_check_mark: garantía    | Estado de cambios  |
 | Distribución  |               | Revelar la fuente |
 | Uso heredado  |               | Uso de red es distribución |
 | Uso privado   |               | Misma licencia |
