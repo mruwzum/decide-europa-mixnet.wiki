@@ -6,5 +6,4 @@
   + [Automatización](./Automatización)
     - [Travis.ci](./Travis)
     - [Heroku](./heroku)
-
-
+  + [Licencia](./Licencia)
