@@ -1,14 +1,14 @@
-# Gestión de las _issues_
-### Título de las _issues_
+# Gestión de las issues
+### Título de las issues:
 Ha de contener un título descriptivo con el fin de poder concretar de que se trata dicha issue
-### Contenido de la _issues_
+### Contenido de la issues:
 El contenido de la issues ha de tener al menos los siguientes elementos:
-* Breve descripción sobre el problema a tratar
-* Pasos a seguir para replicar el error
-* Traza del error, si la hubiera
+* Breve descripción sobre el problema a tratar.
+* Pasos a seguir para replicar el error.
+* Traza del error, si la hubiera.
 
 Adicionalmente, se puede incluir información como la versión de las herramientas que estamos utilizando o cualquier elemento que el autor considere de utilidad para la resolución de la misma
-### Etiquetado de las _issues_
+### Etiquetado de las issues:
 * Se deberá incluir una de las siguientes etiquetas proporcionadas por git a la hora de crear una incidencia con la finalidad de localizar rápidamente de que error se trata.
 > * **Bug:** La incidencia describe un fallo de programación en el software.
 > * **Duplicate:** Ya existe otra incidencia que describe los mismo que esta.
