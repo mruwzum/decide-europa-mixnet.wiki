@@ -3,7 +3,7 @@
   + [Gestión de Issues](./Issues)
   + [ZKP](./ZKP)
   + [Diario del equipo](./Diario-del-equipo)
-  + [Automatización](./Automatización)
+  + [Automatización:](./Automatización)
     - [Travis.ci](./Travis)
     - [Heroku](./heroku)
   + [Licencia](./Licencia)
