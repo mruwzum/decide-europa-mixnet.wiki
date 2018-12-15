@@ -1,4 +1,5 @@
 # Wiki de Decide Europa Mixnet
+:earth_americas:
 En esta wiki queda constancia de todas las normas de _commit_ como la gestión de _issues_ dentro del equipo de decide europa Mixnet
 
 # Estructura del repositorio
