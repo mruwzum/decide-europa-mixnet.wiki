@@ -4,7 +4,7 @@
   + [ZKP](./ZKP)
   + [Diario del equipo](./Diario-del-equipo)
   + [Automatización](./Automatización)
-    - [Travis.ci](./travisci)
+    - [Travis.ci](./Travis)
     - [Heroku](./heroku)
 
 
