@@ -31,3 +31,5 @@ before_script:
 Este archivo indica a Travis que el lenguaje a usar es Python3.6, y configura el entorno de Django además de instalar todas las dependencias necesarias para el correcto despliegue y ejecución de nuestro proyecto.
 
 Al terminar de configurar el proyecto, crea un usuario Postgres llamado Decide, que gestiona la base de datos Decide y migra los datos de prueba del proyecto.
+
+Travis está configurado para que en cada push de nuestro proyecto en la rama Master realice un despliegue nuevo.
