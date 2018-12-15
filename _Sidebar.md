@@ -1,4 +1,4 @@
-* **[Wiki:](https://github.com/mruwzum/decide-europa-mixnet/wiki)**
+📗  **[Wiki:](https://github.com/mruwzum/decide-europa-mixnet/wiki)**
   + [Gestión del código](./Gesti%C3%B3n-del-c%C3%B3digo)
   + [Gestión de Issues](./Issues)
   + [ZKP](./ZKP)
