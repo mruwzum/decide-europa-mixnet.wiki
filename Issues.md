@@ -1,6 +1,6 @@
 # Gestión de las issues
 ### Título de las issues:
-Ha de contener un título descriptivo con el fin de poder concretar de que se trata dicha issue
+Ha de contener un título descriptivo con el fin de poder concretar de que se trata dicha issue.
 ### Contenido de la issues:
 El contenido de la issues ha de tener al menos los siguientes elementos:
 * Breve descripción sobre el problema a tratar.
