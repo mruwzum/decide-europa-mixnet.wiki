@@ -16,7 +16,6 @@ Después de realizar el primer laboratorio con Docker, hemos visto que para real
 * **Día 19/10/2018:**
 El equipo ha elegido el departamento que se encarga de MIXNET. El equipo es consciente de que es una de las partes con un plus de dificultad ya que deberemos tocar temas criptográficos. 
 
-
 * **Día 26/10/2018**
 Se ha discutido la organización de git dentro del proyecto Europa, se ha establecido el flujo de trabajo y la distribución de este.
 
@@ -29,10 +28,8 @@ Primera reunión para explicar las conclusiones que cada uno había extraído. E
 * **Día 4/11/2018**
 Se ha expuesto la posibilidad de realizar las ZKP también conocidas como las pruebas de cero conocimiento. El equipo se ha mostrado unánime en esta decisión y se ha empezado a investigar.
 
-
 * **Día 7/11/2018**
 Se está analizando un paper https://www.irjet.net/archives/V3/i11/IRJET-V3I11298.pdf donde se explica el funcionamiento de las pruebas de 0 conocimiento de una forma muy precisa. Hemos contactado con un profesor de Tarragona que es experto en este tema para aclarar dudas.
-.
 
 * **Día 15/11/2018**
 Se ha empezado a implementar el algoritmo encontrado en el paper que se ha especificado en el anterior post. Creemos tener un código funcional de las pruebas de cero conocimiento. Esperamos a la revisión del código el próximo día 27/11/2018 para verificar el correcto funcionamiento de nuestro código.
@@ -41,4 +38,17 @@ Se ha empezado a implementar el algoritmo encontrado en el paper que se ha espec
 Revisión del código a entregar, de los entornos de desarrollo y del estado del proyecto de forma global. Edición del PDF de la defensa. Planificación del tiempo de la defensa. Creación de documentación y comentado de código.
 
 * **Día 23/11/2018**
-Reunión antes del primer milestone para hacer un “simulacro de defensa” con todo el equipo.
+Se ha decidido crear los tests de manera dinámica en la web de decide
+
+* **Día 2/12/2018**
+Configuración de Travis.ci para la ejecución de la automatización de pruebas y despliegue.
+
+* **Día 4/12/2018**
+Configuración de Heroku y creación de pipeline para que cada vez que se haga un commit de nuestro repositorio, se redespliegue una nueva versión de la aplicación.
+
+* **Día 13/12/2018**
+Edición de la documentación sobre cómo funciona nuestra automación cuando hacemos un commit. Travis y Heroku.
+
+* **Día 15/12/2018**
+Creación de vistas y modelo para que el usuario pueda ejecutar desde la web las pruebas de zkp y de encriptación simétrica. Creación del menú para el usuario. Elección del tipo de licencia de nuestro trabajo.
+Reunión antes del segundo milestone para hacer “simulacro de defensa” con todo el equipo.
