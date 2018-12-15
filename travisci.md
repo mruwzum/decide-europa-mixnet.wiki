@@ -1,3 +1,11 @@
+
+La idea es despreocuparnos de la ejecución manual de las pruebas y que haya un sistema automatizado ejecutándolas de manera periódica o ante ciertos eventos clave. Integrado dentro de un sistema que genere las builds de nuestro proyecto, conformaría un entorno de Integración Continua.
+
+
+Travis CI es muy sencillo de configurar. Para empezar, no hay más que entrar en su web con las credenciales de GitHub, darle al botón “+” (Add New Repository) y seleccionar los repositorios que queremos empezar a activar del listado de repositorios públicos.
+
+Una vez activado, si hacemos click en el símbolo de llave inglesa junto al interruptor, accederemos a los Settings del repositorio en Travis.
+
 Para la creación del proceso automatizado con [Travis.ci](https://travis-ci.com/), hemos vinculado nuestro repositorio de Github y hemos 
 añadido el siguiente archivo de configuración:
 
