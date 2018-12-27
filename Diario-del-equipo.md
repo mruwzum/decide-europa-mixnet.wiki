@@ -69,3 +69,11 @@
 
     Creación de vistas y modelo para que el usuario pueda ejecutar desde la web las pruebas de zkp y de encriptación simétrica. Creación del menú para el usuario. Elección del tipo de licencia de nuestro trabajo.
     Reunión antes del segundo milestone para hacer “simulacro de defensa” con todo el equipo.
+
+* **Día 17/12/2018**
+    Se ha planteado la siguiente iteración para el proyecto. Se trata de añadir formularios para que el usuario pueda probar con valores propios el correcto funcionamiento de las pruebas. Además se ha propuesto la integración de otros proyectos al nuestro.
+
+* **Día 26/12/2018**
+    Se han implementado los cambios mencionados el día 17, se está esperando a que los otros módulos nos den luz verde para empezar a integrar otros submodulos
+
+    
