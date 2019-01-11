@@ -45,11 +45,15 @@
     Se ha empezado a implementar el algoritmo encontrado en el paper que se ha especificado en el anterior post. Creemos tener un código funcional de las pruebas de cero conocimiento. Esperamos a la revisión del código el próximo día 27/11/2018 para verificar el correcto funcionamiento de nuestro código.
 
 * **Día 20/11/2018**
-
+    
+    En la entrega del M1 parte del equipo no pudo trabajar en el desarrollo del programa debido a tareas de otras asignaturas, se habló con esta parte del equipo para buscar soluciones.
 
     Revisión del código a entregar, de los entornos de desarrollo y del estado del proyecto de forma global. Edición del PDF de la defensa. Planificación del tiempo de la defensa. Creación de documentación y comentado de código.
 
 * **Día 23/11/2018**
+
+
+* **Día 25/11/2018**
 
     Se ha decidido crear los tests de manera dinámica en la web de decide
 
@@ -70,10 +74,23 @@
     Creación de vistas y modelo para que el usuario pueda ejecutar desde la web las pruebas de zkp y de encriptación simétrica. Creación del menú para el usuario. Elección del tipo de licencia de nuestro trabajo.
     Reunión antes del segundo milestone para hacer “simulacro de defensa” con todo el equipo.
 
+
+
 * **Día 17/12/2018**
     Se ha planteado la siguiente iteración para el proyecto. Se trata de añadir formularios para que el usuario pueda probar con valores propios el correcto funcionamiento de las pruebas. Además se ha propuesto la integración de otros proyectos al nuestro.
+
+* **Día 20/12/2018**
+    Parte del grupo aún no ha realizado ninguna tarea, siguen alegando que tienen mucha faena de otras asignaturas. Se les ha asignado una tarea sencilla con la finalidad de ver su implicación.
 
 * **Día 26/12/2018**
     Se han implementado los cambios mencionados el día 17, se está esperando a que los otros módulos nos den luz verde para empezar a integrar otros submodulos
 
-    
+* **Día 28/12/2018**
+    Se ha hablado con integrantes de otros submodulos de Decide con la finalidad de buscar colaboraciones entre módulos. De momento el módulo encargado de autenticar nos ha dado la posibilidad de añadir una funcionalidad para que únicamente un usuario registrado pueda realizar las pruebas creadas.
+
+* **Día 3/1/2019**
+    Los integrantes que aún no han realizado ninguna tarea siguen sin realizar cambios en decide. El resto del grupo ha decidido cerrar cuanto antes la entrega del proyecto
+
+* **Día 5/1/2019**
+    Parte del equipo se ha reunido con la finalidad de perfilar la entrega del M3 y preparar la entrevista para el próximo viernes
+
