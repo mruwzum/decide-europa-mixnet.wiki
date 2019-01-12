@@ -55,7 +55,7 @@
 
 * **Día 25/11/2018**
 
-    Se ha decidido crear los tests de manera dinámica en la web de decide
+    Se ha decidido crear los tests de manera dinámica en la web de decide.
 
 * **Día 2/12/2018**
 
@@ -83,14 +83,14 @@
     Parte del grupo aún no ha realizado ninguna tarea, siguen alegando que tienen mucha faena de otras asignaturas. Se les ha asignado una tarea sencilla con la finalidad de ver su implicación.
 
 * **Día 26/12/2018**
-    Se han implementado los cambios mencionados el día 17, se está esperando a que los otros módulos nos den luz verde para empezar a integrar otros submodulos
+    Se han implementado los cambios mencionados el día 17, se está esperando a que los otros módulos nos den luz verde para empezar a integrar otros submodulos.
 
 * **Día 28/12/2018**
     Se ha hablado con integrantes de otros submodulos de Decide con la finalidad de buscar colaboraciones entre módulos. De momento el módulo encargado de autenticar nos ha dado la posibilidad de añadir una funcionalidad para que únicamente un usuario registrado pueda realizar las pruebas creadas.
 
 * **Día 3/1/2019**
-    Los integrantes que aún no han realizado ninguna tarea siguen sin realizar cambios en decide. El resto del grupo ha decidido cerrar cuanto antes la entrega del proyecto
+    Los integrantes que aún no han realizado ninguna tarea siguen sin realizar cambios en decide. El resto del grupo ha decidido cerrar cuanto antes la entrega del proyecto.
 
 * **Día 5/1/2019**
-    Parte del equipo se ha reunido con la finalidad de perfilar la entrega del M3 y preparar la entrevista para el próximo viernes
+    Parte del equipo se ha reunido con la finalidad de perfilar la entrega del M3 y preparar la entrevista para el próximo viernes.
 
