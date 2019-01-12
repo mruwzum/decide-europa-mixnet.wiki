@@ -2,6 +2,8 @@ Proceso de las ZKP  :key:
 =====================================
 Para explicar las ZKP (pruebas de cero conocimiento) se utilizará una analogía con Bob y Alice dónde se explicará a profuncidad el funcionamiento del algoritmo que hemos implementado. En este ejemplo se plantea la existencia de una cueva circular en la que hay una puerta cerrada con llave. La prueba de cero conocimiento consiste en que Alice entra en la cueva mientras Bob espera fuera. Una vez Alice ha entrado en la cueva Bob se acerca a la bifurcación y grita una salida derecha o izquierda que deberá tomar Alice. Si Alice conoce el secreto (posee la llave) podrá salir siempre por la salida que indique Bob. De esta manera se Alice ha demostrado a Bob que conoce el secreto sin enseñar la llave.
 
+Este proceso es obtenido del siguiente [artículo](https://www.irjet.net/archives/V3/i11/IRJET-V3I11298.pdf)
+
 1️⃣ : Bob elige los siguientes 4 parametros
 -------------------------------------------------
 - Un primo P largo de tal forma que la descomposición de ese primo sea intratable.
